@@ -738,18 +738,11 @@ invitationSlides.forEach((slide) => {
 
 const rsvpNumbers = {
 
-    siti: "6283897653992",
+    siti: "6283183448586",
 
     iqbal: "6285374169553"
 
 };
-
-
-// PESAN OTOMATIS WHATSAPP
-
-const rsvpMessage =
-    "Assalamualaikum, saya ingin mengonfirmasi kehadiran pada acara pernikahan Siti & Iqbal tanggal 26 Desember 2026.";
-
 
 // ELEMEN PANEL
 
@@ -769,13 +762,13 @@ const contactIqbal =
     document.getElementById("contactIqbal");
 
 
-// MEMBUAT LINK WHATSAPP
+// MEMBUAT LINK WHATSAPP TANPA PESAN OTOMATIS
 
 contactSiti.href =
-    `https://wa.me/${rsvpNumbers.siti}?text=${encodeURIComponent(rsvpMessage)}`;
+    `https://wa.me/${rsvpNumbers.siti}`;
 
 contactIqbal.href =
-    `https://wa.me/${rsvpNumbers.iqbal}?text=${encodeURIComponent(rsvpMessage)}`;
+    `https://wa.me/${rsvpNumbers.iqbal}`;
 
 
 // MEMBUKA PANEL
